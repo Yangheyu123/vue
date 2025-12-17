@@ -1,0 +1,18 @@
+export const DEFAULT_CONFIG = {
+    text: '',
+    fontSize: 24,
+    lineHeight: 1.5,
+    letterSpacing: 0,
+    fontWeight: 'normal',
+    textAlign: 'left',
+    textColor: '#1f2937',
+    padding: 60,
+    maxWidth: 800,
+    minHeight: 400,
+    backgroundColor: '#ffffff',
+    backgroundImages: [],
+    useGradient: false,
+    gradientStart: '#ffffff',
+    gradientEnd: '#f3f4f6',
+    gradientDirection: 'to bottom right',
+};
